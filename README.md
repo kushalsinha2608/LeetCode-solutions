@@ -288,6 +288,7 @@ My solution to leetcode problems
 | ------- |
 | [0020-valid-parentheses](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0042-trapping-rain-water) |
+| [0155-min-stack](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
@@ -370,4 +371,8 @@ My solution to leetcode problems
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
