@@ -95,6 +95,7 @@ My solution to leetcode problems
 | [1679-max-number-of-k-sum-pairs](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [3046-split-the-array](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3046-split-the-array) |
+| [3945-digit-frequency-score](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3945-digit-frequency-score) |
 ## Linked List
 |  |
 | ------- |
@@ -135,6 +136,7 @@ My solution to leetcode problems
 | [3783-mirror-distance-of-an-integer](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3783-mirror-distance-of-an-integer) |
 | [3870-count-commas-in-range](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3871-count-commas-in-range-ii) |
+| [3945-digit-frequency-score](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3945-digit-frequency-score) |
 ## Recursion
 |  |
 | ------- |
