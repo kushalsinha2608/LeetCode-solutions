@@ -60,6 +60,7 @@ My solution to leetcode problems
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2256-minimum-average-difference](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2706-buy-two-chocolates](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2706-buy-two-chocolates) |
 | [3046-split-the-array](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3046-split-the-array) |
@@ -74,6 +75,7 @@ My solution to leetcode problems
 | [0724-find-pivot-index](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0724-find-pivot-index) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/1480-running-sum-of-1d-array) |
+| [2256-minimum-average-difference](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
