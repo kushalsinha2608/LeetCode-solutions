@@ -6,7 +6,7 @@ class Solution {
         columnNumber--;
         int rem = columnNumber%26;
         ans=(char)(rem+'A')+ans;
-        columnNumber=columnNumber/26;
+        columnNumber/=26;
     }    
     return ans;
     }
