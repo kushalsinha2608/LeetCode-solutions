@@ -118,6 +118,7 @@ My solution to leetcode problems
 | [0048-rotate-image](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0069-sqrtx) |
+| [0168-excel-sheet-column-title](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0263-ugly-number) |
@@ -158,6 +159,7 @@ My solution to leetcode problems
 | [0020-valid-parentheses](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0125-valid-palindrome) |
+| [0168-excel-sheet-column-title](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0242-valid-anagram](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0389-find-the-difference) |
