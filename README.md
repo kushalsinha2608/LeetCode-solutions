@@ -44,6 +44,7 @@ My solution to leetcode problems
 | [0503-next-greater-element-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0724-find-pivot-index](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0739-daily-temperatures) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -321,6 +322,7 @@ My solution to leetcode problems
 | [0232-implement-queue-using-stacks](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
@@ -347,6 +349,7 @@ My solution to leetcode problems
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0258-add-digits) |
+| [0735-asteroid-collision](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0735-asteroid-collision) |
 | [1518-water-bottles](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/1518-water-bottles) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
