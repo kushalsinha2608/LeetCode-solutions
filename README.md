@@ -170,6 +170,7 @@ My solution to leetcode problems
 | [0344-reverse-string](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0392-is-subsequence) |
+| [0402-remove-k-digits](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0402-remove-k-digits) |
 | [0541-reverse-string-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0567-permutation-in-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -304,6 +305,7 @@ My solution to leetcode problems
 | [0011-container-with-most-water](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0402-remove-k-digits](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0455-assign-cookies) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -330,6 +332,7 @@ My solution to leetcode problems
 | [0155-min-stack](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0402-remove-k-digits](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0735-asteroid-collision) |
@@ -341,6 +344,7 @@ My solution to leetcode problems
 | [0042-trapping-rain-water](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0739-daily-temperatures) |
