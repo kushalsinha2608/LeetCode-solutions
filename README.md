@@ -23,6 +23,7 @@ My solution to leetcode problems
 | [0073-set-matrix-zeroes](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0088-merge-sorted-array) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0128-longest-consecutive-sequence) |
@@ -321,6 +322,7 @@ My solution to leetcode problems
 | ------- |
 | [0020-valid-parentheses](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0232-implement-queue-using-stacks) |
@@ -333,6 +335,7 @@ My solution to leetcode problems
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0739-daily-temperatures) |
@@ -427,4 +430,8 @@ My solution to leetcode problems
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0455-assign-cookies) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
