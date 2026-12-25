@@ -131,6 +131,7 @@ My solution to leetcode problems
 | [0258-add-digits](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -398,6 +399,7 @@ My solution to leetcode problems
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
