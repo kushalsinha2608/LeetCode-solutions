@@ -152,6 +152,7 @@ My solution to leetcode problems
 | [3783-mirror-distance-of-an-integer](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3783-mirror-distance-of-an-integer) |
 | [3870-count-commas-in-range](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3945-digit-frequency-score) |
 ## Recursion
 |  |
@@ -186,6 +187,7 @@ My solution to leetcode problems
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -386,6 +388,7 @@ My solution to leetcode problems
 | [3222-find-the-winning-player-in-coin-game](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Union-Find
 |  |
