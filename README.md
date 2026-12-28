@@ -145,6 +145,7 @@ My solution to leetcode problems
 | [2652-sum-multiples](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2769-find-the-maximum-achievable-number) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
+| [3280-convert-date-to-binary](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3280-convert-date-to-binary) |
 | [3360-stone-removal-game](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -185,6 +186,7 @@ My solution to leetcode problems
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3280-convert-date-to-binary](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/3894-traffic-signal-color) |
