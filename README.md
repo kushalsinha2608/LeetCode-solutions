@@ -479,4 +479,8 @@ My solution to leetcode problems
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/0239-sliding-window-maximum) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/kushalsinha2608/LeetCode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
